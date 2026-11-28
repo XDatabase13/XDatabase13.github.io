@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "数理投資情報部 ハブ集約データ。市況9指標 + 5サイトカード情報。",
-    "generated_at": "2026-11-28T07:40:43+09:00",
+    "generated_at": "2026-11-29T07:40:43+09:00",
     "overall_status": "complete",
     "_status_vocabulary": {
       "overall_status": "complete=全指標正常 / partial=一部staleまたは取得失敗",
@@ -70,23 +70,23 @@
       "label": "USD/JPY",
       "ticker": "USDJPY=X",
       "close": 159.515,
-      "change_pct": 0.1884,
-      "date": "2026-11-27",
+      "change_pct": 0.1469,
+      "date": "2026-11-28",
       "status": "ok"
     },
     "btc": {
       "label": "BTC",
       "ticker": "BTC-USD",
-      "close": 59662.8398,
-      "change_pct": -1.3751,
-      "date": "2026-11-27",
+      "close": 59327.4414,
+      "change_pct": -0.9002,
+      "date": "2026-11-28",
       "status": "ok"
     }
   },
   "cards": {
     "sbg": {
       "status": "complete",
-      "generated_at": "2026-11-28T07:30:40+09:00",
+      "generated_at": "2026-11-29T07:30:41+09:00",
       "nav_per_share": 7525,
       "discount_pct": 60.3,
       "close": 2984.5,
@@ -95,33 +95,33 @@
     },
     "crypto": {
       "status": "complete",
-      "generated_at": "2026-11-28T07:30:50+09:00",
+      "generated_at": "2026-11-29T07:30:49+09:00",
       "mstr": {
-        "mnav_premium": 0.965022,
+        "mnav_premium": 0.972883,
         "price_change_pct": 2.076
       },
       "metaplanet": {
-        "mnav_premium": 0.833433,
+        "mnav_premium": 0.840637,
         "price_change_pct": 3.9773
       },
       "_fetch_status": "ok"
     },
     "kioxia": {
       "status": "complete",
-      "generated_at": "2026-11-28T07:30:59+09:00",
+      "generated_at": "2026-11-29T07:30:55+09:00",
       "kioxia": {
         "per": 2.47,
         "price_change_pct": 8.8637
       },
       "sndk": {
-        "per": 3.05,
-        "price_change_pct": -9.5715
+        "per": 3.37,
+        "price_change_pct": -2.7131
       },
       "_fetch_status": "ok"
     },
     "momentum": {
       "status": "complete",
-      "generated_at": "2026-11-28T07:30:46+09:00",
+      "generated_at": "2026-11-29T07:30:49+09:00",
       "mean_corr_10": 0.8576,
       "top_high_pair": {
         "a": "4062",
@@ -137,7 +137,7 @@
     },
     "aiManifold": {
       "status": "complete",
-      "generated_at": "2026-11-28T07:30:48+09:00",
+      "generated_at": "2026-11-29T07:31:00+09:00",
       "total": 54,
       "up": 50,
       "down": 4,
@@ -153,7 +153,7 @@
     },
     "aiSupplyDag": {
       "status": "complete",
-      "generated_at": "2026-11-28T07:31:18+09:00",
+      "generated_at": "2026-11-29T07:31:04+09:00",
       "total": 56,
       "up": 51,
       "down": 3,
