@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "数理投資情報部 ハブ集約データ。市況9指標 + 5サイトカード情報。",
-    "generated_at": "2026-12-01T07:40:46+09:00",
+    "generated_at": "2026-12-02T07:40:40+09:00",
     "overall_status": "complete",
     "_status_vocabulary": {
       "overall_status": "complete=全指標正常 / partial=一部staleまたは取得失敗",
@@ -13,159 +13,159 @@
     "jp_large_etf": {
       "label": "国内大型株ETF（1321）",
       "ticker": "1321.T",
-      "close": 624.7,
-      "change_pct": 2.1921,
-      "date": "2026-11-30",
+      "close": 628.3,
+      "change_pct": 0.5763,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "topix_etf": {
       "label": "国内市場ETF（1306）",
       "ticker": "1306.T",
-      "close": 407.9,
-      "change_pct": 1.6193,
-      "date": "2026-11-30",
+      "close": 411.0,
+      "change_pct": 0.76,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "growth250": {
       "label": "国内新興株ETF（2516）",
       "ticker": "2516.T",
-      "close": 537.0,
-      "change_pct": -1.1778,
-      "date": "2026-11-30",
+      "close": 542.4,
+      "change_pct": 1.0056,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "dow_etf": {
       "label": "米国主要30社ETF（DIA）",
       "ticker": "DIA",
-      "close": 507.43,
-      "change_pct": -0.0335,
-      "date": "2026-11-30",
+      "close": 509.16,
+      "change_pct": 0.3409,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "sp500_etf": {
       "label": "米国大型株ETF（SPY）",
       "ticker": "SPY",
-      "close": 732.92,
-      "change_pct": 0.6316,
-      "date": "2026-11-30",
+      "close": 739.05,
+      "change_pct": 0.8364,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "nasdaq_etf": {
       "label": "NASDAQ市場ETF（ONEQ）",
       "ticker": "ONEQ",
-      "close": 96.5,
-      "change_pct": 1.3336,
-      "date": "2026-11-30",
+      "close": 97.88,
+      "change_pct": 1.4301,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "sox_etf": {
       "label": "米国半導体ETF（SOXX）",
       "ticker": "SOXX",
-      "close": 137.91,
-      "change_pct": 2.8642,
-      "date": "2026-11-30",
+      "close": 144.86,
+      "change_pct": 5.0395,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "usdjpy": {
       "label": "USD/JPY",
       "ticker": "USDJPY=X",
-      "close": 159.562,
-      "change_pct": 0.1764,
-      "date": "2026-11-30",
+      "close": 160.776,
+      "change_pct": 0.7615,
+      "date": "2026-12-01",
       "status": "ok"
     },
     "btc": {
       "label": "BTC",
       "ticker": "BTC-USD",
-      "close": 58852.5117,
-      "change_pct": -1.8462,
-      "date": "2026-11-30",
+      "close": 59723.4688,
+      "change_pct": 0.3155,
+      "date": "2026-12-01",
       "status": "ok"
     }
   },
   "cards": {
     "sbg": {
       "status": "complete",
-      "generated_at": "2026-12-01T07:30:45+09:00",
-      "nav_per_share": 7515,
-      "discount_pct": 58.9,
-      "close": 3089.0,
-      "price_change_pct": 3.5014,
+      "generated_at": "2026-12-02T07:30:47+09:00",
+      "nav_per_share": 7769,
+      "discount_pct": 58.4,
+      "close": 3235.0,
+      "price_change_pct": 4.7264,
       "_fetch_status": "ok"
     },
     "crypto": {
       "status": "complete",
-      "generated_at": "2026-12-01T07:30:49+09:00",
+      "generated_at": "2026-12-02T07:30:46+09:00",
       "mstr": {
-        "mnav_premium": 0.9623,
-        "price_change_pct": -2.5361
+        "mnav_premium": 0.997393,
+        "price_change_pct": 7.3413
       },
       "metaplanet": {
-        "mnav_premium": 0.806964,
-        "price_change_pct": -5.4645
+        "mnav_premium": 0.768566,
+        "price_change_pct": 0.0
       },
       "_fetch_status": "ok"
     },
     "kioxia": {
       "status": "complete",
-      "generated_at": "2026-12-01T07:30:53+09:00",
+      "generated_at": "2026-12-02T07:30:48+09:00",
       "kioxia": {
-        "per": 2.78,
-        "price_change_pct": 12.3787
+        "per": 2.77,
+        "price_change_pct": -0.1685
       },
       "sndk": {
-        "per": 3.21,
-        "price_change_pct": -4.8361
+        "per": 3.35,
+        "price_change_pct": 4.4974
       },
       "_fetch_status": "ok"
     },
     "momentum": {
       "status": "complete",
-      "generated_at": "2026-12-01T07:30:48+09:00",
-      "mean_corr_10": 0.8702,
+      "generated_at": "2026-12-02T07:30:59+09:00",
+      "mean_corr_10": 0.8626,
       "top_high_pair": {
         "a": "4062",
         "b": "6723",
-        "rho": 0.9875
+        "rho": 0.9866
       },
       "top_low_pair": {
         "a": "5706",
         "b": "6098",
-        "rho": 0.3127
+        "rho": 0.2926
       },
       "_fetch_status": "ok"
     },
     "aiManifold": {
       "status": "complete",
-      "generated_at": "2026-12-01T07:30:55+09:00",
+      "generated_at": "2026-12-02T07:30:52+09:00",
       "total": 54,
-      "up": 52,
-      "down": 2,
+      "up": 39,
+      "down": 15,
       "top": {
-        "code": "5344",
-        "change_pct": 14.234
+        "code": "3905",
+        "change_pct": 19.6592
       },
       "bot": {
-        "code": "9433",
-        "change_pct": -1.3099
+        "code": "6890",
+        "change_pct": -5.4558
       },
       "_fetch_status": "ok"
     },
     "aiSupplyDag": {
       "status": "complete",
-      "generated_at": "2026-12-01T07:31:10+09:00",
+      "generated_at": "2026-12-02T07:31:08+09:00",
       "total": 56,
-      "up": 48,
-      "down": 5,
+      "up": 41,
+      "down": 12,
       "top_gainer": {
-        "name": "キオクシア",
-        "ticker": "285A.T",
-        "change_pct": 12.38
+        "name": "Corning",
+        "ticker": "GLW",
+        "change_pct": 8.81
       },
       "top_loser": {
-        "name": "Qualcomm",
-        "ticker": "QCOM",
-        "change_pct": -4.76
+        "name": "ソニー",
+        "ticker": "6758.T",
+        "change_pct": -2.98
       },
       "_fetch_status": "ok"
     }
