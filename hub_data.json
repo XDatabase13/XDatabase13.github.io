@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "数理投資情報部 ハブ集約データ。市況9指標 + 5サイトカード情報。",
-    "generated_at": "2026-12-21T07:40:42+09:00",
+    "generated_at": "2026-12-22T07:40:48+09:00",
     "overall_status": "complete",
     "_status_vocabulary": {
       "overall_status": "complete=全指標正常 / partial=一部staleまたは取得失敗",
@@ -37,135 +37,135 @@
     "dow_etf": {
       "label": "米国主要30社ETF（DIA）",
       "ticker": "DIA",
-      "close": 495.34,
-      "change_pct": 1.0424,
-      "date": "2026-12-18",
+      "close": 497.38,
+      "change_pct": 0.4118,
+      "date": "2026-12-21",
       "status": "ok"
     },
     "sp500_etf": {
       "label": "米国大型株ETF（SPY）",
       "ticker": "SPY",
-      "close": 727.39,
-      "change_pct": 1.1472,
-      "date": "2026-12-18",
+      "close": 731.48,
+      "change_pct": 0.5623,
+      "date": "2026-12-21",
       "status": "ok"
     },
     "nasdaq_etf": {
       "label": "NASDAQ市場ETF（ONEQ）",
       "ticker": "ONEQ",
-      "close": 98.17,
-      "change_pct": 1.7939,
-      "date": "2026-12-18",
+      "close": 98.61,
+      "change_pct": 0.4482,
+      "date": "2026-12-21",
       "status": "ok"
     },
     "sox_etf": {
       "label": "米国半導体ETF（SOXX）",
       "ticker": "SOXX",
-      "close": 148.74,
-      "change_pct": -0.0269,
-      "date": "2026-12-18",
+      "close": 147.52,
+      "change_pct": -0.8202,
+      "date": "2026-12-21",
       "status": "ok"
     },
     "usdjpy": {
       "label": "USD/JPY",
       "ticker": "USDJPY=X",
-      "close": 161.641,
-      "change_pct": 0.0898,
-      "date": "2026-12-20",
+      "close": 161.59,
+      "change_pct": 0.0582,
+      "date": "2026-12-21",
       "status": "ok"
     },
     "btc": {
       "label": "BTC",
       "ticker": "BTC-USD",
-      "close": 46053.8203,
-      "change_pct": -2.1107,
-      "date": "2026-12-20",
+      "close": 45056.8203,
+      "change_pct": -2.908,
+      "date": "2026-12-21",
       "status": "ok"
     }
   },
   "cards": {
     "sbg": {
       "status": "complete",
-      "generated_at": "2026-12-21T07:30:57+09:00",
-      "nav_per_share": 8245,
-      "discount_pct": 48.7,
-      "close": 4229.0,
-      "price_change_pct": 0.9549,
+      "generated_at": "2026-12-22T07:30:42+09:00",
+      "nav_per_share": 8304,
+      "discount_pct": 45.6,
+      "close": 4520.0,
+      "price_change_pct": 6.8811,
       "_fetch_status": "ok"
     },
     "crypto": {
       "status": "complete",
-      "generated_at": "2026-12-21T07:30:48+09:00",
+      "generated_at": "2026-12-22T07:30:43+09:00",
       "mstr": {
-        "mnav_premium": 1.030962,
-        "price_change_pct": 0.5952
+        "mnav_premium": 1.05325,
+        "price_change_pct": -1.978
       },
       "metaplanet": {
-        "mnav_premium": 0.917896,
-        "price_change_pct": 4.6154
+        "mnav_premium": 1.024617,
+        "price_change_pct": 6.6176
       },
       "_fetch_status": "ok"
     },
     "kioxia": {
       "status": "complete",
-      "generated_at": "2026-12-21T07:30:57+09:00",
+      "generated_at": "2026-12-22T07:30:56+09:00",
       "kioxia": {
-        "per": 2.82,
-        "price_change_pct": -0.6914
+        "per": 2.72,
+        "price_change_pct": -3.3981
       },
       "sndk": {
-        "per": 3.3,
-        "price_change_pct": -4.3812
+        "per": 3.28,
+        "price_change_pct": -0.5091
       },
       "_fetch_status": "ok"
     },
     "momentum": {
       "status": "complete",
-      "generated_at": "2026-12-21T07:30:48+09:00",
-      "mean_corr_10": 0.7299,
+      "generated_at": "2026-12-22T07:30:54+09:00",
+      "mean_corr_10": 0.7139,
       "top_high_pair": {
-        "a": "8035",
-        "b": "6525",
-        "rho": 0.9661
+        "a": "6976",
+        "b": "5706",
+        "rho": 0.9611
       },
       "top_low_pair": {
-        "a": "6920",
+        "a": "6723",
         "b": "5803",
-        "rho": 0.304
+        "rho": 0.2922
       },
       "_fetch_status": "ok"
     },
     "aiManifold": {
       "status": "complete",
-      "generated_at": "2026-12-20T07:30:57+09:00",
+      "generated_at": "2026-12-22T07:31:03+09:00",
       "total": 54,
-      "up": 36,
-      "down": 17,
+      "up": 40,
+      "down": 13,
       "top": {
-        "code": "6857",
-        "change_pct": 4.9454
+        "code": "6324",
+        "change_pct": 10.2508
       },
       "bot": {
-        "code": "6723",
-        "change_pct": -8.0235
+        "code": "3905",
+        "change_pct": -4.7181
       },
       "_fetch_status": "ok"
     },
     "aiSupplyDag": {
       "status": "complete",
-      "generated_at": "2026-12-21T07:30:56+09:00",
+      "generated_at": "2026-12-22T07:31:08+09:00",
       "total": 56,
-      "up": 38,
-      "down": 16,
+      "up": 32,
+      "down": 21,
       "top_gainer": {
-        "name": "CoreWeave",
-        "ticker": "CRWV",
-        "change_pct": 7.56
+        "name": "ソフトバンクG",
+        "ticker": "9984.T",
+        "change_pct": 6.88
       },
       "top_loser": {
-        "name": "Micron",
-        "ticker": "MU",
-        "change_pct": -6.22
+        "name": "Astera Labs",
+        "ticker": "ALAB",
+        "change_pct": -6.7
       },
       "_fetch_status": "ok"
     }
