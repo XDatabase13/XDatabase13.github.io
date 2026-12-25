@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "数理投資情報部 ハブ集約データ。市況9指標 + 5サイトカード情報。",
-    "generated_at": "2026-12-25T07:40:42+09:00",
+    "generated_at": "2026-12-26T07:40:40+09:00",
     "overall_status": "partial",
     "_status_vocabulary": {
       "overall_status": "complete=全指標正常 / partial=一部staleまたは取得失敗",
@@ -13,25 +13,25 @@
     "jp_large_etf": {
       "label": "国内大型株ETF（1321）",
       "ticker": "1321.T",
-      "close": 632.2,
-      "change_pct": 0.8133,
-      "date": "2026-12-24",
+      "close": 627.6,
+      "change_pct": -0.7276,
+      "date": "2026-12-25",
       "status": "ok"
     },
     "topix_etf": {
       "label": "国内市場ETF（1306）",
       "ticker": "1306.T",
-      "close": 412.9,
-      "change_pct": 0.8303,
-      "date": "2026-12-24",
+      "close": 411.2,
+      "change_pct": -0.4117,
+      "date": "2026-12-25",
       "status": "ok"
     },
     "growth250": {
       "label": "国内新興株ETF（2516）",
       "ticker": "2516.T",
-      "close": 552.5,
-      "change_pct": 0.766,
-      "date": "2026-12-24",
+      "close": 544.5,
+      "change_pct": -1.448,
+      "date": "2026-12-25",
       "status": "ok"
     },
     "dow_etf": {
@@ -69,17 +69,17 @@
     "usdjpy": {
       "label": "USD/JPY",
       "ticker": "USDJPY=X",
-      "close": 161.954,
-      "change_pct": 0.2135,
-      "date": "2026-12-24",
+      "close": 161.8,
+      "change_pct": -0.0056,
+      "date": "2026-12-25",
       "status": "ok"
     },
     "btc": {
       "label": "BTC",
       "ticker": "BTC-USD",
-      "close": 49048.6211,
-      "change_pct": 4.3615,
-      "date": "2026-12-24",
+      "close": 49866.0703,
+      "change_pct": 1.3796,
+      "date": "2026-12-25",
       "status": "ok"
     }
   },
@@ -91,7 +91,7 @@
       "discount_pct": 43.5,
       "close": 4517.0,
       "price_change_pct": 1.9869,
-      "_fetch_status": "ok"
+      "_fetch_status": "failed"
     },
     "crypto": {
       "status": "complete",
@@ -104,52 +104,52 @@
         "mnav_premium": 0.922982,
         "price_change_pct": -4.9383
       },
-      "_fetch_status": "ok"
+      "_fetch_status": "failed"
     },
     "kioxia": {
       "status": "complete",
-      "generated_at": "2026-12-24T07:31:07+09:00",
+      "generated_at": "2026-12-26T07:30:56+09:00",
       "kioxia": {
-        "per": 2.69,
-        "price_change_pct": 0.4372
+        "per": 2.59,
+        "price_change_pct": -0.8184
       },
       "sndk": {
         "per": 3.12,
-        "price_change_pct": -4.9374
+        "price_change_pct": 0.1661
       },
-      "_fetch_status": "failed"
+      "_fetch_status": "ok"
     },
     "momentum": {
       "status": "complete",
-      "generated_at": "2026-12-25T07:30:46+09:00",
-      "mean_corr_10": 0.7282,
+      "generated_at": "2026-12-26T07:30:49+09:00",
+      "mean_corr_10": 0.6493,
       "top_high_pair": {
         "a": "8035",
-        "b": "7735",
-        "rho": 0.9581
+        "b": "3436",
+        "rho": 0.9504
       },
       "top_low_pair": {
-        "a": "6920",
-        "b": "6525",
-        "rho": 0.157
+        "a": "285A",
+        "b": "6920",
+        "rho": 0.0962
       },
       "_fetch_status": "ok"
     },
     "aiManifold": {
       "status": "complete",
-      "generated_at": "2026-12-24T07:30:57+09:00",
+      "generated_at": "2026-12-26T07:30:55+09:00",
       "total": 54,
-      "up": 7,
-      "down": 45,
+      "up": 12,
+      "down": 42,
       "top": {
-        "code": "6324",
-        "change_pct": 0.6006
+        "code": "6315",
+        "change_pct": 3.1613
       },
       "bot": {
-        "code": "6857",
-        "change_pct": -5.9893
+        "code": "6324",
+        "change_pct": -5.7234
       },
-      "_fetch_status": "failed"
+      "_fetch_status": "ok"
     },
     "aiSupplyDag": {
       "status": "complete",
@@ -167,14 +167,15 @@
         "ticker": "285A.T",
         "change_pct": -2.94
       },
-      "_fetch_status": "ok"
+      "_fetch_status": "failed"
     }
   },
   "alerts": {
     "_comment": "overall_status が partial のとき UI に表示できる。",
     "messages": [
-      "[警告] kioxia: data.json 取得失敗。前回値を保持します。",
-      "[警告] aiManifold: data.json 取得失敗。前回値を保持します。"
+      "[警告] sbg: data.json 取得失敗。前回値を保持します。",
+      "[警告] crypto: data.json 取得失敗。前回値を保持します。",
+      "[警告] aiSupplyDag: data.json 取得失敗。前回値を保持します。"
     ]
   }
 }
