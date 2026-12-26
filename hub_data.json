@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "数理投資情報部 ハブ集約データ。市況9指標 + 5サイトカード情報。",
-    "generated_at": "2026-12-26T07:40:40+09:00",
+    "generated_at": "2026-12-27T07:40:50+09:00",
     "overall_status": "partial",
     "_status_vocabulary": {
       "overall_status": "complete=全指標正常 / partial=一部staleまたは取得失敗",
@@ -72,43 +72,43 @@
       "close": 161.8,
       "change_pct": -0.0056,
       "date": "2026-12-25",
-      "status": "ok"
+      "status": "stale"
     },
     "btc": {
       "label": "BTC",
       "ticker": "BTC-USD",
-      "close": 49866.0703,
-      "change_pct": 1.3796,
-      "date": "2026-12-25",
+      "close": 49116.7617,
+      "change_pct": -1.483,
+      "date": "2026-12-26",
       "status": "ok"
     }
   },
   "cards": {
     "sbg": {
       "status": "complete",
-      "generated_at": "2026-12-25T07:30:39+09:00",
-      "nav_per_share": 7999,
-      "discount_pct": 43.5,
-      "close": 4517.0,
-      "price_change_pct": 1.9869,
-      "_fetch_status": "failed"
+      "generated_at": "2026-12-27T07:30:53+09:00",
+      "nav_per_share": 7995,
+      "discount_pct": 44.5,
+      "close": 4439.0,
+      "price_change_pct": -1.7268,
+      "_fetch_status": "ok"
     },
     "crypto": {
       "status": "complete",
-      "generated_at": "2026-12-25T07:30:38+09:00",
+      "generated_at": "2026-12-27T07:30:42+09:00",
       "mstr": {
-        "mnav_premium": 1.031169,
+        "mnav_premium": 1.043094,
         "price_change_pct": 7.3115
       },
       "metaplanet": {
-        "mnav_premium": 0.922982,
-        "price_change_pct": -4.9383
+        "mnav_premium": 0.941897,
+        "price_change_pct": 0.6494
       },
-      "_fetch_status": "failed"
+      "_fetch_status": "ok"
     },
     "kioxia": {
       "status": "complete",
-      "generated_at": "2026-12-26T07:30:56+09:00",
+      "generated_at": "2026-12-27T07:30:52+09:00",
       "kioxia": {
         "per": 2.59,
         "price_change_pct": -0.8184
@@ -121,7 +121,7 @@
     },
     "momentum": {
       "status": "complete",
-      "generated_at": "2026-12-26T07:30:49+09:00",
+      "generated_at": "2026-12-27T07:30:51+09:00",
       "mean_corr_10": 0.6493,
       "top_high_pair": {
         "a": "8035",
@@ -137,7 +137,7 @@
     },
     "aiManifold": {
       "status": "complete",
-      "generated_at": "2026-12-26T07:30:55+09:00",
+      "generated_at": "2026-12-27T07:30:57+09:00",
       "total": 54,
       "up": 12,
       "down": 42,
@@ -153,29 +153,27 @@
     },
     "aiSupplyDag": {
       "status": "complete",
-      "generated_at": "2026-12-25T07:31:05+09:00",
+      "generated_at": "2026-12-27T07:31:03+09:00",
       "total": 56,
-      "up": 32,
-      "down": 21,
+      "up": 20,
+      "down": 34,
       "top_gainer": {
         "name": "TOWA",
         "ticker": "6315.T",
-        "change_pct": 9.13
+        "change_pct": 3.16
       },
       "top_loser": {
-        "name": "キオクシア",
-        "ticker": "285A.T",
-        "change_pct": -2.94
+        "name": "レゾナック",
+        "ticker": "4004.T",
+        "change_pct": -3.08
       },
-      "_fetch_status": "failed"
+      "_fetch_status": "ok"
     }
   },
   "alerts": {
     "_comment": "overall_status が partial のとき UI に表示できる。",
     "messages": [
-      "[警告] sbg: data.json 取得失敗。前回値を保持します。",
-      "[警告] crypto: data.json 取得失敗。前回値を保持します。",
-      "[警告] aiSupplyDag: data.json 取得失敗。前回値を保持します。"
+      "[警告] USD/JPY(USDJPY=X): yfinanceが古い日付(2026-12-24) を返した → 前回値(2026-12-25)を保持"
     ]
   }
 }
