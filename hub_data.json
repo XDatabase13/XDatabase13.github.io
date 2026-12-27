@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "数理投資情報部 ハブ集約データ。市況9指標 + 5サイトカード情報。",
-    "generated_at": "2026-12-27T07:40:50+09:00",
+    "generated_at": "2026-12-28T07:40:46+09:00",
     "overall_status": "partial",
     "_status_vocabulary": {
       "overall_status": "complete=全指標正常 / partial=一部staleまたは取得失敗",
@@ -69,25 +69,25 @@
     "usdjpy": {
       "label": "USD/JPY",
       "ticker": "USDJPY=X",
-      "close": 161.8,
-      "change_pct": -0.0056,
-      "date": "2026-12-25",
-      "status": "stale"
+      "close": 161.855,
+      "change_pct": 0.0284,
+      "date": "2026-12-27",
+      "status": "ok"
     },
     "btc": {
       "label": "BTC",
       "ticker": "BTC-USD",
-      "close": 49116.7617,
-      "change_pct": -1.483,
-      "date": "2026-12-26",
+      "close": 49501.5898,
+      "change_pct": 0.4137,
+      "date": "2026-12-27",
       "status": "ok"
     }
   },
   "cards": {
     "sbg": {
       "status": "complete",
-      "generated_at": "2026-12-27T07:30:53+09:00",
-      "nav_per_share": 7995,
+      "generated_at": "2026-12-28T07:30:40+09:00",
+      "nav_per_share": 7997,
       "discount_pct": 44.5,
       "close": 4439.0,
       "price_change_pct": -1.7268,
@@ -95,20 +95,20 @@
     },
     "crypto": {
       "status": "complete",
-      "generated_at": "2026-12-27T07:30:42+09:00",
+      "generated_at": "2026-12-28T07:30:41+09:00",
       "mstr": {
-        "mnav_premium": 1.043094,
+        "mnav_premium": 1.026781,
         "price_change_pct": 7.3115
       },
       "metaplanet": {
-        "mnav_premium": 0.941897,
+        "mnav_premium": 0.925789,
         "price_change_pct": 0.6494
       },
       "_fetch_status": "ok"
     },
     "kioxia": {
       "status": "complete",
-      "generated_at": "2026-12-27T07:30:52+09:00",
+      "generated_at": "2026-12-28T07:30:52+09:00",
       "kioxia": {
         "per": 2.59,
         "price_change_pct": -0.8184
@@ -133,11 +133,11 @@
         "b": "6920",
         "rho": 0.0962
       },
-      "_fetch_status": "ok"
+      "_fetch_status": "failed"
     },
     "aiManifold": {
       "status": "complete",
-      "generated_at": "2026-12-27T07:30:57+09:00",
+      "generated_at": "2026-12-28T07:31:04+09:00",
       "total": 54,
       "up": 12,
       "down": 42,
@@ -167,13 +167,14 @@
         "ticker": "4004.T",
         "change_pct": -3.08
       },
-      "_fetch_status": "ok"
+      "_fetch_status": "failed"
     }
   },
   "alerts": {
     "_comment": "overall_status が partial のとき UI に表示できる。",
     "messages": [
-      "[警告] USD/JPY(USDJPY=X): yfinanceが古い日付(2026-12-24) を返した → 前回値(2026-12-25)を保持"
+      "[警告] momentum: data.json 取得失敗。前回値を保持します。",
+      "[警告] aiSupplyDag: data.json 取得失敗。前回値を保持します。"
     ]
   }
 }
