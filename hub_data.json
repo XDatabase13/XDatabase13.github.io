@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "数理投資情報部 ハブ集約データ。市況9指標 + 5サイトカード情報。",
-    "generated_at": "2026-12-30T07:40:40+09:00",
+    "generated_at": "2026-12-31T08:36:49+09:00",
     "overall_status": "complete",
     "_status_vocabulary": {
       "overall_status": "complete=全指標正常 / partial=一部staleまたは取得失敗",
@@ -13,73 +13,73 @@
     "jp_large_etf": {
       "label": "国内大型株ETF（1321）",
       "ticker": "1321.T",
-      "close": 632.7,
-      "change_pct": 1.232,
-      "date": "2026-12-29",
+      "close": 636.6,
+      "change_pct": 0.6164,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "topix_etf": {
       "label": "国内市場ETF（1306）",
       "ticker": "1306.T",
-      "close": 417.5,
-      "change_pct": 1.2121,
-      "date": "2026-12-29",
+      "close": 419.3,
+      "change_pct": 0.4311,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "growth250": {
       "label": "国内新興株ETF（2516）",
       "ticker": "2516.T",
-      "close": 565.0,
-      "change_pct": 2.9894,
-      "date": "2026-12-29",
+      "close": 568.9,
+      "change_pct": 0.6903,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "dow_etf": {
       "label": "米国主要30社ETF（DIA）",
       "ticker": "DIA",
-      "close": 503.8,
-      "change_pct": -0.0555,
-      "date": "2026-12-29",
+      "close": 498.8,
+      "change_pct": -0.9925,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "sp500_etf": {
       "label": "米国大型株ETF（SPY）",
       "ticker": "SPY",
-      "close": 736.27,
-      "change_pct": -0.3128,
-      "date": "2026-12-29",
+      "close": 729.61,
+      "change_pct": -0.9046,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "nasdaq_etf": {
       "label": "NASDAQ市場ETF（ONEQ）",
       "ticker": "ONEQ",
-      "close": 98.31,
-      "change_pct": -0.6368,
-      "date": "2026-12-29",
+      "close": 97.48,
+      "change_pct": -0.8443,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "sox_etf": {
       "label": "米国半導体ETF（SOXX）",
       "ticker": "SOXX",
-      "close": 139.97,
-      "change_pct": -1.8512,
-      "date": "2026-12-29",
+      "close": 137.82,
+      "change_pct": -1.536,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "usdjpy": {
       "label": "USD/JPY",
       "ticker": "USDJPY=X",
-      "close": 162.683,
-      "change_pct": 0.4793,
-      "date": "2026-12-29",
+      "close": 162.417,
+      "change_pct": -0.1021,
+      "date": "2026-12-30",
       "status": "ok"
     },
     "btc": {
       "label": "BTC",
       "ticker": "BTC-USD",
-      "close": 47998.6914,
-      "change_pct": -1.9735,
-      "date": "2026-12-29",
+      "close": 49773.5,
+      "change_pct": 3.6234,
+      "date": "2026-12-30",
       "status": "ok"
     }
   },
